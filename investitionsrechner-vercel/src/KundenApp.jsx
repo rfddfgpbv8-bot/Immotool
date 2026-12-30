@@ -822,13 +822,38 @@ export default function KundenApp() {
         <section className="rechtstext" id="impressum">
           <div className="huelle">
             <h2>Impressum</h2>
-            <p>Platzhalter. Hier gehören die Anbieterkennzeichnung nach § 5 DDG, Anschrift, Vertretungsberechtigte, Kontakt und Registerangaben hin. Bitte vor dem Start vollständig ergänzen.</p>
+            <h3>Angaben gemäß § 5 DDG</h3>
+            <p>Jacobus Grundbesitz GmbH<br />Neenkamp 6<br />24598 Boostedt</p>
+            <h3>Vertreten durch</h3>
+            <p>Matthias Jacob, Geschäftsführer</p>
+            <h3>Kontakt</h3>
+            <p>E-Mail: <a href="mailto:investition@jacobus-grundbesitz.de">investition@jacobus-grundbesitz.de</a></p>
+            <h3>Registereintrag</h3>
+            <p>Handelsregister: Amtsgericht Kiel, HRB 22139 KI</p>
+            <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+            <p>Matthias Jacob, Neenkamp 6, 24598 Boostedt</p>
+            <h3>Hinweis zum Rechner</h3>
+            <p>Der Investitionsrechner liefert eine unverbindliche Modellrechnung. Er ist keine Anlage-, Steuer- oder Rechtsberatung. Für die Richtigkeit der Ergebnisse im Einzelfall übernehmen wir keine Gewähr.</p>
           </div>
         </section>
         <section className="rechtstext" id="datenschutz">
           <div className="huelle">
             <h2>Datenschutz</h2>
-            <p>Platzhalter. Hier gehört die Datenschutzerklärung hin: verantwortliche Stelle, Zweck der Verarbeitung (Bearbeitung von Anfragen, Kundenzugang), Empfänger und Auftragsverarbeiter (Hosting, E-Mail-Versand, Datenbank), Speicherdauer und Ihre Rechte. Bitte vor dem Start von einer fachkundigen Stelle prüfen lassen.</p>
+            <h3>1. Verantwortliche Stelle</h3>
+            <p>Jacobus Grundbesitz GmbH, Neenkamp 6, 24598 Boostedt, vertreten durch den Geschäftsführer Matthias Jacob. E-Mail: <a href="mailto:investition@jacobus-grundbesitz.de">investition@jacobus-grundbesitz.de</a></p>
+            <h3>2. Hosting und Server-Logdaten</h3>
+            <p>Diese Website wird bei Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA, gehostet. Beim Aufruf der Seite verarbeitet Vercel technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Adresse und Browserangaben, um die Seite sicher und stabil auszuliefern. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf das EU-U.S. Data Privacy Framework beziehungsweise auf Standardvertragsklauseln der EU-Kommission.</p>
+            <h3>3. Nutzung des Rechners</h3>
+            <p>Ihre Eingaben im Rechner werden ausschließlich in Ihrem Browser verarbeitet und nicht an uns übertragen. Wir setzen keine Cookies zu Analyse- oder Werbezwecken und keine Tracking-Dienste ein.</p>
+            <h3>4. Anfrageformular</h3>
+            <p>Wenn Sie uns über das Formular eine Anfrage senden, verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, freiwillig Ihre Telefonnummer und Nachricht sowie auf Wunsch Ihre aktuelle Berechnung. Zweck ist die Bearbeitung Ihrer Anfrage. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit mit Wirkung für die Zukunft widerrufen können, sowie bei Anfragen zu einem möglichen Kauf die Durchführung vorvertraglicher Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO). Für den Versand der Anfrage per E-Mail nutzen wir den Dienst Resend (USA), für die Speicherung der Anfrage den Datenbankdienst Supabase. Mit beiden Dienstleistern bestehen Verträge zur Auftragsverarbeitung.</p>
+            <h3>5. Kundenzugang</h3>
+            <p>Für einen Kundenzugang speichern wir Ihre E-Mail-Adresse, ein verschlüsseltes Passwort und die von Ihnen gespeicherten Berechnungen bei Supabase. Damit Sie angemeldet bleiben, legt die Seite ein technisch notwendiges Anmeldekennzeichen im Speicher Ihres Browsers ab (§ 25 Abs. 2 TDDDG). Rechtsgrundlage ist die Bereitstellung des von Ihnen gewünschten Zugangs (Art. 6 Abs. 1 lit. b DSGVO).</p>
+            <h3>6. Speicherdauer</h3>
+            <p>Anfragen löschen wir, sobald sie abschließend bearbeitet sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Daten des Kundenzugangs speichern wir, bis Sie den Zugang löschen lassen.</p>
+            <h3>7. Ihre Rechte</h3>
+            <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung, auf Datenübertragbarkeit sowie auf Widerspruch gegen die Verarbeitung (Art. 15 bis 21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit widerrufen. Außerdem können Sie sich bei einer Datenschutzaufsichtsbehörde beschweren, zum Beispiel beim Unabhängigen Landeszentrum für Datenschutz Schleswig-Holstein in Kiel.</p>
+            <p>Stand: Dezember 2026</p>
           </div>
         </section>
       </main>

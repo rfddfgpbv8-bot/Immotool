@@ -297,6 +297,8 @@ export const KUNDEN_CSS = `
 .jb .rechtstext { padding: 40px 0; border-top: 1px solid var(--linie); }
 .jb .rechtstext h2 { font-size: 28px; margin-bottom: 12px; }
 .jb .rechtstext p { max-width: 70ch; color: var(--gedaempft); }
+.jb .rechtstext h3 { font-size: 17px; margin: 22px 0 6px; }
+.jb .rechtstext p + p { margin-top: 10px; }
 .jb .dialog-hinter { position: fixed; inset: 0; background: rgba(10,14,12,.55); z-index: 50; display: grid; place-items: center; padding: 16px; }
 .jb .dialog { background: var(--platte); border: 1px solid var(--linie); border-radius: 18px; width: min(420px, 100%); padding: 26px; display: grid; gap: 16px; }
 .jb .dialog h2 { font-size: 26px; }
